@@ -4,58 +4,89 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SMMM Barış Salih Varol | Yalova Serbest Muhasebeci Mali Müşavir</title>
-  <meta name="description" content="SMMM Barış Salih Varol — Yalova Merkez mali müşavirlik ofisi. Şirket kuruluşu, e-Defter, vergi planlaması, SGK teşvik ve 2026 güncel interaktif maaş, kıdem, SMM, KDV hesaplayıcıları." />
+  <meta name="description" content="SMMM Barış Salih Varol — Yalova Merkez Serbest Muhasebeci Mali Müşavirlik Ofisi. Şirket kuruluşu, e-Defter/e-Fatura, vergi planlaması, SGK teşvik danışmanlığı ve 2026 interaktif mali hesaplama araçları." />
+  <link rel="canonical" href="https://salihvarol.com/" />
   <meta name="theme-color" content="#0a1120" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://salihvarol.com/" />
   <meta property="og:title" content="SMMM Barış Salih Varol — Yalova Mali Müşavir" />
-  <meta property="og:description" content="Güvenilir, hızlı ve şeffaf mali yönetim. 2026 interaktif hesaplayıcılar ve vergi takvimi." />
-  <meta property="og:image" content="assets/img/hero.jpg" />
+  <meta property="og:description" content="Güvenilir, hızlı ve şeffaf mali yönetim. 2026 interaktif hesaplayıcılar, şirket rehberi ve vergi takvimi." />
+  <meta property="og:image" content="https://salihvarol.com/assets/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
-  <script src="assets/js/app.js" defer></script>
+  <script src="/assets/js/app.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "SMMM Barış Salih Varol — Mali Müşavirlik Ofisi",
+    "url": "https://salihvarol.com/",
+    "image": "https://salihvarol.com/assets/img/hero.jpg",
+    "telephone": "+905305279553",
+    "email": "mmsalihvarol@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Süleyman Bey Mah. Mimar Sinan Cad. No: 8/9",
+      "addressLocality": "Merkez",
+      "addressRegion": "Yalova",
+      "addressCountry": "TR"
+    },
+    "areaServed": "Yalova"
+  }
+  </script>
 </head>
 <body>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 
-  <!-- ================= HEADER ================= -->
   <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a href="#ana-sayfa" class="brand" aria-label="SMMM Barış Salih Varol ana sayfa">
+    <div class="header-shell">
+      <a href="/" class="brand" aria-label="SMMM Barış Salih Varol ana sayfa">
         <span class="brand-mark">SV</span>
         <span class="brand-text"><strong>Barış Salih Varol</strong><span>SMMM · Yalova</span></span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Ana menü">
-        <span class="nav-pill" id="navPill"></span>
-        <a href="#hizmetler">Hizmetler</a>
-        <a href="#hesaplayicilar">Hesaplayıcılar</a>
-        <a href="#sirket-rehberi">Şirket Rehberi</a>
-        <a href="#hadler">2026 Hadler</a>
-        <a href="#takvim">Takvim</a>
-        <a href="#iletisim">İletişim</a>
+        <span class="nav-pill" id="navPill" aria-hidden="true"></span>
+        <a href="/" class="active" aria-current="page">Ana Sayfa</a>
+        <a href="/hizmetler/">Hizmetler</a>
+        <a href="/hesaplayicilar/">Hesaplayıcılar</a>
+        <a href="/sirket-rehberi/">Şirket Rehberi</a>
+        <a href="/2026-hadler/">2026 Hadler</a>
+        <a href="/vergi-takvimi/">Takvim</a>
+        <a href="/iletisim/">İletişim</a>
       </nav>
       <div class="header-actions">
-        <a href="#iletisim" class="btn btn-brass btn-sm" id="headerCta"><i data-lucide="calendar-check"></i>Ön Görüşme</a>
+        <a href="/iletisim/" class="btn btn-brass header-cta"><i data-lucide="calendar-check"></i>Ön Görüşme</a>
         <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false"><span></span></button>
       </div>
     </div>
   </header>
 
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobil menü">
-    <a href="#hizmetler">Hizmetler</a>
-    <a href="#hesaplayicilar">Hesaplayıcılar</a>
-    <a href="#sirket-rehberi">Şirket Rehberi</a>
-    <a href="#hadler">2026 Hadler</a>
-    <a href="#takvim">Vergi Takvimi</a>
-    <a href="#iletisim">İletişim &amp; Randevu</a>
+    <div class="mobile-links">
+      <a href="/" class="active" aria-current="page"><span class="m-idx">01</span><span class="m-title">Ana Sayfa</span><i data-lucide="arrow-right"></i></a>
+      <a href="/hizmetler/"><span class="m-idx">02</span><span class="m-title">Hizmetler</span><i data-lucide="arrow-right"></i></a>
+      <a href="/hesaplayicilar/"><span class="m-idx">03</span><span class="m-title">Hesaplayıcılar</span><i data-lucide="arrow-right"></i></a>
+      <a href="/sirket-rehberi/"><span class="m-idx">04</span><span class="m-title">Şirket Rehberi</span><i data-lucide="arrow-right"></i></a>
+      <a href="/2026-hadler/"><span class="m-idx">05</span><span class="m-title">2026 Hadler</span><i data-lucide="arrow-right"></i></a>
+      <a href="/vergi-takvimi/"><span class="m-idx">06</span><span class="m-title">Vergi Takvimi</span><i data-lucide="arrow-right"></i></a>
+      <a href="/iletisim/"><span class="m-idx">07</span><span class="m-title">İletişim &amp; Randevu</span><i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="mobile-foot">
+      <a href="tel:+905305279553" class="btn btn-ghost btn-sm"><i data-lucide="phone"></i>0530 527 95 53</a>
+      <a href="https://wa.me/905305279553" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm"><i data-lucide="message-circle"></i>WhatsApp</a>
+    </div>
   </nav>
 
   <main>
     <!-- ================= HERO ================= -->
     <section class="hero" id="ana-sayfa">
       <div class="hero-media" id="heroMedia">
-        <img src="assets/img/hero.jpg" alt="Yalova sahiline bakan mali müşavirlik ofisi masası" fetchpriority="high" />
+        <img src="/assets/img/hero.jpg" alt="Yalova sahiline bakan mali müşavirlik ofisi masası" fetchpriority="high" />
       </div>
       <div class="hero-spot" id="heroSpot"></div>
 
@@ -67,17 +98,16 @@
             <strong>SMMM Barış Salih Varol</strong> olarak Yalova ve çevresindeki işletmelere şirket kuruluşu, e-Defter/e-Fatura, vergi planlaması, SGK teşvik yönetimi ve finansal raporlamada uçtan uca, proaktif destek sunuyoruz.
           </p>
           <div class="hero-ctas">
-            <a href="#hesaplayicilar" class="btn btn-brass magnetic"><i data-lucide="calculator"></i>Hesaplayıcıları Dene</a>
+            <a href="/hesaplayicilar/" class="btn btn-brass magnetic"><i data-lucide="calculator"></i>2026 Hesaplayıcıları Dene</a>
             <a href="https://wa.me/905305279553?text=Merhaba%20Salih%20Bey%2C%20mali%20m%C3%BC%C5%9Favirlik%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic"><i data-lucide="message-circle"></i>WhatsApp ile Yazın</a>
           </div>
           <div class="hero-meta">
-            <div><strong class="num" data-count="4">0</strong><span>Hesaplama aracı</span></div>
+            <div><strong class="num" data-count="4">0</strong><span>İnteraktif hesaplayıcı</span></div>
             <div><strong class="num" data-count="2026">0</strong><span>Güncel mevzuat &amp; hadler</span></div>
             <div><strong class="num" data-count="24" data-suffix=" sa">0</strong><span>İçinde geri dönüş</span></div>
           </div>
         </div>
 
-        <!-- Canlı maaş simülatörü -->
         <aside class="sim-card" id="simCard" aria-label="Canlı maaş simülatörü">
           <div class="sim-head">
             <div>
@@ -105,7 +135,7 @@
           </div>
           <div class="sim-foot">
             <span>Toplam işveren maliyeti: <b class="num" id="simCost" style="color:#fff">—</b></span>
-            <a href="#hesaplayicilar" class="link-arrow" style="color:var(--brass-300)">Detaylı <i data-lucide="arrow-right"></i></a>
+            <a href="/hesaplayicilar/" class="link-arrow" style="color:var(--brass-300)">Detaylı <i data-lucide="arrow-right"></i></a>
           </div>
         </aside>
       </div>
@@ -121,6 +151,7 @@
         <div class="deadline-info">
           <span class="tag">Sıradaki son gün</span>
           <span id="deadlineText">—</span>
+          <a href="/vergi-takvimi/" class="deadline-link">Tüm takvim →</a>
         </div>
         <div class="countdown num" id="countdown" aria-live="polite">
           <div><b id="cdD">00</b><span>Gün</span></div>
@@ -131,20 +162,64 @@
       </div>
     </div>
 
-    <!-- ================= HİZMETLER ================= -->
-    <section class="section grain" id="hizmetler">
+    <!-- ================= KEŞFET HUB ================= -->
+    <section class="section grain">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Kurumsal çözümler</span>
-          <h2>Tüm mali süreçleriniz, <em>tek elden.</em></h2>
-          <p class="lead">Şahıs işletmelerinden sermaye şirketlerine kadar vergi, muhasebe ve sosyal güvenlik süreçlerinizi tek noktadan yönetiyoruz.</p>
+          <span class="eyebrow">Dijital mali müşavirlik</span>
+          <h2>İhtiyacınız olan tüm araçlar ve <em>çözümler</em>.</h2>
+          <p class="lead">Her başlık için özel olarak hazırlanmış etkileşimli sayfalardan dilediğinize geçin.</p>
         </div>
 
-        <div class="services reveal" style="--d:.1s">
-          <div class="service-list" id="serviceList" role="tablist" aria-label="Hizmetler"></div>
-          <article class="service-panel" id="servicePanel" role="tabpanel" aria-live="polite"></article>
-        </div>
+        <div class="hub-grid">
+          <a href="/hizmetler/" class="hub-card reveal">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="briefcase"></i></span><span class="hub-num">01</span></div>
+            <h3>Mali Müşavirlik Hizmetleri</h3>
+            <p>Genel muhasebe, e-Defter/e-Fatura, şirket kuruluşu, vergi planlaması, SGK teşvik ve KOSGEB danışmanlığı.</p>
+            <span class="hub-foot">Hizmetleri incele <i data-lucide="arrow-right"></i></span>
+          </a>
 
+          <a href="/hesaplayicilar/" class="hub-card reveal" style="--d:.06s">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="calculator"></i></span><span class="hub-num">02</span></div>
+            <h3>2026 Mali Hesaplama Merkezi</h3>
+            <p>Brüt→Net maaş ve Sankey akışı, kıdem &amp; ihbar tazminatı, e-SMM makbuzu ve KDV tevkifat araçları.</p>
+            <span class="hub-foot">Hesaplamaya başla <i data-lucide="arrow-right"></i></span>
+          </a>
+
+          <a href="/sirket-rehberi/" class="hub-card reveal" style="--d:.12s">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="building-2"></i></span><span class="hub-num">03</span></div>
+            <h3>Şirket Türü Rehberi</h3>
+            <p>Sürüklenebilir vergi grafiğiyle Şahıs, Limited ve Anonim Şirket yapılarını 2026 oranlarıyla karşılaştırın.</p>
+            <span class="hub-foot">Rehberi aç <i data-lucide="arrow-right"></i></span>
+          </a>
+
+          <a href="/2026-hadler/" class="hub-card reveal" style="--d:.04s">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="percent"></i></span><span class="hub-num">04</span></div>
+            <h3>2026 Hadler &amp; Vergi Dilimleri</h3>
+            <p>Asgari ücret, SGK tavanı, yemek istisnası, fatura sınırı ve canlı gelir vergisi dilim simülatörü.</p>
+            <span class="hub-foot">Hadleri gör <i data-lucide="arrow-right"></i></span>
+          </a>
+
+          <a href="/vergi-takvimi/" class="hub-card reveal" style="--d:.1s">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="calendar-days"></i></span><span class="hub-num">05</span></div>
+            <h3>Vergi Takvimi &amp; Mevzuat</h3>
+            <p>Aralık 2026 GİB beyanname son günleri, güncel tebliğ özetleri ve resmî kurumlara tek tıkla erişim.</p>
+            <span class="hub-foot">Takvimi aç <i data-lucide="arrow-right"></i></span>
+          </a>
+
+          <a href="/iletisim/" class="hub-card reveal" style="--d:.16s">
+            <div class="hub-top"><span class="hub-icon"><i data-lucide="map-pin"></i></span><span class="hub-num">06</span></div>
+            <h3>İletişim &amp; Yalova Ofis</h3>
+            <p>Hızlı ön görüşme formu, WhatsApp hattı, telefon ve Yalova Merkez ofis konumuyla doğrudan ulaşın.</p>
+            <span class="hub-foot">Randevu planla <i data-lucide="arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NASIL ÇALIŞIYORUZ ================= -->
+    <section class="section calc-section grain">
+      <div class="container">
         <div class="process" id="process">
           <div class="section-head reveal">
             <span class="eyebrow">Nasıl çalışıyoruz</span>
@@ -160,443 +235,56 @@
             </ol>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ================= HESAPLAYICILAR ================= -->
-    <section class="section calc-section grain" id="hesaplayicilar">
-      <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Canlı &amp; etkileşimli</span>
-          <h2>2026 Mali Hesaplama <em>Merkezi</em></h2>
-          <p class="lead">Değerleri değiştirin; sonuçlar ve grafikler anında güncellensin. Tüm oranlar 2026 resmî mevzuat ve hadlerine göre.</p>
-        </div>
-
-        <div class="calc-tabs-wrap reveal">
-          <div class="seg" id="calcTabs" role="tablist">
-            <span class="seg-pill"></span>
-            <button class="active" data-tab="maas" role="tab">Brüt → Net Maaş</button>
-            <button data-tab="kidem" role="tab">Kıdem &amp; İhbar</button>
-            <button data-tab="smm" role="tab">Serbest Meslek Makbuzu</button>
-            <button data-tab="kdv" role="tab">KDV &amp; Tevkifat</button>
-          </div>
-        </div>
-
-        <!-- Maaş -->
-        <div class="calc-panel active" id="panel-maas">
-          <div class="card inputs light-range">
-            <div class="field">
-              <div class="field-label"><label for="maasBrut">Aylık brüt ücret</label><output class="num" id="maasBrutOut">33.030 ₺</output></div>
-              <input type="range" id="maasBrutRange" min="33030" max="300000" step="500" value="33030" aria-label="Aylık brüt ücret kaydırıcı" />
-              <div class="input-tl"><input class="input num" type="number" id="maasBrut" min="33030" step="500" value="33030" /></div>
-              <div class="chips" id="maasPresets">
-                <button class="chip active" data-v="33030">Asgari</button>
-                <button class="chip" data-v="55000">55.000</button>
-                <button class="chip" data-v="95000">95.000</button>
-                <button class="chip" data-v="150000">150.000</button>
-              </div>
-            </div>
-            <div class="field">
-              <span class="field-label">İşveren SGK oranı</span>
-              <div class="chips" id="maasSektor">
-                <button class="chip" data-v="0.1675">İmalat %16,75</button>
-                <button class="chip active" data-v="0.1975">Diğer %19,75</button>
-                <button class="chip" data-v="0.2175">Standart %21,75</button>
-              </div>
-            </div>
-            <div class="field">
-              <div class="field-label"><label for="maasKum">Önceki kümülatif GV matrahı</label></div>
-              <div class="input-tl"><input class="input num" type="number" id="maasKum" min="0" step="10000" value="0" /></div>
-              <span class="field-hint">2026 ücret dilimleri (%15–%40) ve asgari ücret GV/DV istisnası otomatik uygulanır.</span>
-            </div>
-          </div>
-
-          <div class="result-grid">
-            <div class="kpis">
-              <div class="kpi hl"><span>Net maaş</span><b class="num" id="rNet">—</b></div>
-              <div class="kpi"><span>İşveren maliyeti</span><b class="num" id="rCost">—</b></div>
-              <div class="kpi"><span>Nete dönüşüm</span><b class="num" id="rRatio">—</b></div>
-            </div>
-            <div class="card sankey-wrap">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
-                <h3 style="font-size:1.15rem">İşveren maliyetinin akışı</h3>
-                <span class="field-hint">Bir akışın üzerine gelin</span>
-              </div>
-              <svg class="sankey" id="sankey" viewBox="0 0 640 300" role="img" aria-label="İşveren maliyeti akış diyagramı"></svg>
-              <div class="tooltip" id="sankeyTip"></div>
-            </div>
-            <div class="card rows" id="maasRows"></div>
-          </div>
-        </div>
-
-        <!-- Kıdem -->
-        <div class="calc-panel" id="panel-kidem">
-          <div class="card inputs light-range">
-            <div class="field">
-              <div class="field-label"><label for="kidemBrutRange">Giydirilmiş aylık brüt</label><output class="num" id="kidemBrutOut">55.000 ₺</output></div>
-              <input type="range" id="kidemBrutRange" min="33030" max="200000" step="500" value="55000" />
-            </div>
-            <div class="field">
-              <div class="field-label"><label for="kidemYil">Çalışma süresi</label><output class="num" id="kidemSureOut">4 yıl 6 ay</output></div>
-              <input type="range" id="kidemSureRange" min="0" max="360" step="1" value="54" aria-label="Toplam çalışma süresi (ay)" />
-              <div class="form-row" style="grid-template-columns:1fr 1fr 1fr">
-                <div class="field"><span class="field-hint">Yıl</span><input class="input num" type="number" id="kidemYil" min="0" max="50" value="4" /></div>
-                <div class="field"><span class="field-hint">Ay</span><input class="input num" type="number" id="kidemAy" min="0" max="11" value="6" /></div>
-                <div class="field"><span class="field-hint">Gün</span><input class="input num" type="number" id="kidemGun" min="0" max="30" value="0" /></div>
-              </div>
-            </div>
-            <div class="gauge">
-              <div class="gauge-top"><span>Ücret / kıdem tavanı</span><span class="num" id="gaugeTxt">—</span></div>
-              <div class="gauge-bar"><i id="gaugeFill"></i><em id="gaugeMark"></em></div>
-              <span class="field-hint">01.07–31.12.2026 kıdem tavanı: <b>73.729,87 ₺</b></span>
-            </div>
-            <p class="note" id="kidemNote" hidden>Brüt ücret tavanı aştığı için kıdem hesabında tavan tutar esas alındı.</p>
-          </div>
-
-          <div class="result-grid">
-            <div class="card">
-              <h3 style="font-size:1.15rem">İhbar süresi zaman çizelgesi</h3>
-              <div class="tenure">
-                <div class="tenure-track">
-                  <div class="tenure-fill" id="tenureFill"></div>
-                  <span class="tenure-mark" style="left:12.5%" data-m="6">2 → 4 hf</span>
-                  <span class="tenure-mark" style="left:37.5%" data-m="18">6 hf</span>
-                  <span class="tenure-mark" style="left:75%" data-m="36">8 hf</span>
-                  <span class="tenure-mark below" style="left:25%" data-m="12">Kıdem hakkı</span>
-                </div>
-                <div class="tenure-scale"><span>0</span><span>1 yıl</span><span>2 yıl</span><span>3 yıl</span><span>4 yıl+</span></div>
-              </div>
-            </div>
-            <div class="duo">
-              <div class="mini">
-                <span class="eyebrow">Kıdem tazminatı</span>
-                <b class="num" id="kNet">—</b>
-                <small>Net · Brüt <span class="num" id="kBrut">—</span> · DV <span class="num" id="kDv">—</span></small>
-              </div>
-              <div class="mini">
-                <span class="eyebrow">İhbar tazminatı</span>
-                <b class="num" id="iNet">—</b>
-                <small><span id="iSure">—</span> · Kesinti <span class="num" id="iKes">—</span></small>
-              </div>
-            </div>
-            <div class="total-bar"><span>Toplam tahmini net tazminat</span><b class="num" id="tToplam">—</b></div>
-          </div>
-        </div>
-
-        <!-- SMM -->
-        <div class="calc-panel" id="panel-smm">
-          <div class="card inputs">
-            <div class="field">
-              <span class="field-label">Hesaplama yönü</span>
-              <div class="chips" id="smmMod">
-                <button class="chip active" data-v="brut">Brütten</button>
-                <button class="chip" data-v="net">Netten</button>
-                <button class="chip" data-v="tahsil">Tahsil edilenden</button>
-              </div>
-            </div>
-            <div class="field">
-              <label class="field-label" for="smmTutar">Tutar</label>
-              <div class="input-tl"><input class="input num" type="number" id="smmTutar" min="0" step="100" value="10000" /></div>
-            </div>
-            <div class="field">
-              <span class="field-label">KDV oranı</span>
-              <div class="chips" id="smmKdv">
-                <button class="chip active" data-v="0.20">%20</button>
-                <button class="chip" data-v="0.10">%10</button>
-                <button class="chip" data-v="0">İstisna</button>
-              </div>
-            </div>
-            <div class="field">
-              <span class="field-label">GV stopajı</span>
-              <div class="chips" id="smmStopaj">
-                <button class="chip active" data-v="0.20">%20 Stopaj</button>
-                <button class="chip" data-v="0">Nihai tüketici</button>
-              </div>
-            </div>
-          </div>
-          <div class="receipt-wrap">
-            <div class="receipt">
-              <div class="receipt-head"><span>e-SMM · Önizleme</span><strong>Serbest Meslek Makbuzu</strong></div>
-              <div class="rows">
-                <div><span>Brüt ücret</span><b class="num" id="sBrut">—</b></div>
-                <div><span>GV stopajı</span><b class="num neg" id="sStopaj">—</b></div>
-                <div><span>Net ücret</span><b class="num" id="sNet">—</b></div>
-                <div><span>Hesaplanan KDV</span><b class="num pos" id="sKdv">—</b></div>
-              </div>
-              <div class="receipt-total"><span>Tahsil edilecek</span><b class="num" id="sTahsil">—</b></div>
-            </div>
-            <div class="card">
-              <h3 style="font-size:1.05rem;margin-bottom:12px">Brütten tahsilata</h3>
-              <svg class="waterfall" id="waterfall" viewBox="0 0 320 240" role="img" aria-label="Brüt ücretten tahsil edilecek tutara şelale grafiği"></svg>
-            </div>
-          </div>
-        </div>
-
-        <!-- KDV -->
-        <div class="calc-panel" id="panel-kdv">
-          <div class="card inputs">
-            <div class="field">
-              <label class="field-label" for="kdvTutar">Fatura tutarı</label>
-              <div class="input-tl"><input class="input num" type="number" id="kdvTutar" min="0" step="100" value="25000" /></div>
-              <div class="chips" id="kdvTip">
-                <button class="chip active" data-v="haric">KDV hariç</button>
-                <button class="chip" data-v="dahil">KDV dahil</button>
-              </div>
-            </div>
-            <div class="field">
-              <span class="field-label">KDV oranı</span>
-              <div class="chips" id="kdvOran">
-                <button class="chip active" data-v="0.20">%20</button>
-                <button class="chip" data-v="0.10">%10</button>
-                <button class="chip" data-v="0.01">%1</button>
-              </div>
-            </div>
-            <div class="field">
-              <div class="field-label"><span>Tevkifat oranı</span><output class="num" id="tevOut">5/10</output></div>
-              <div class="tevkifat-picker" id="tevPicker" aria-label="Tevkifat oranı seçici"></div>
-              <span class="field-hint">Kutulara tıklayarak oranı seçin. Uygulanan oranlar: 2, 3, 4, 5, 7, 9/10. Tekrar tıklamak tevkifatı kaldırır.</span>
-            </div>
-          </div>
-          <div class="result-grid">
-            <div class="card">
-              <h3 style="font-size:1.15rem;margin-bottom:16px">Fatura bileşenleri</h3>
-              <div class="split-bar" id="kdvBar">
-                <div style="background:var(--ink-900)" id="kbM">Matrah</div>
-                <div style="background:var(--sea-500)" id="kbS">KDV</div>
-                <div style="background:var(--rust-400)" id="kbT">Tevkifat</div>
-              </div>
-              <div class="split-legend">
-                <span><i class="dot" style="background:var(--ink-900)"></i>Matrah</span>
-                <span><i class="dot" style="background:var(--sea-500)"></i>Satıcıya ödenen KDV</span>
-                <span><i class="dot" style="background:var(--rust-400)"></i>Alıcının tevkif ettiği KDV</span>
-              </div>
-            </div>
-            <div class="card rows">
-              <div><span>KDV matrahı</span><b class="num" id="kMatrah">—</b></div>
-              <div><span>Hesaplanan toplam KDV</span><b class="num" id="kToplam">—</b></div>
-              <div><span>Alıcı tarafından tevkif edilen</span><b class="num neg" id="kTevkif">—</b></div>
-              <div><span>Satıcıya ödenecek KDV</span><b class="num pos" id="kBeyan">—</b></div>
-            </div>
-            <div class="total-bar"><span>Ödenecek fatura toplamı</span><b class="num" id="kOdenecek">—</b></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= ŞİRKET REHBERİ ================= -->
-    <section class="section on-dark grain" id="sirket-rehberi">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Girişimciler için</span>
-          <h2>Hangi şirket türü <em>size</em> daha uygun?</h2>
-          <p class="lead">Grafikteki tutamacı sürükleyin ya da kaydırıcıyı kullanın. 2026 gelir vergisi tarifesi ile %25 kurumlar vergisini aynı eksende karşılaştırın.</p>
-        </div>
-        <div class="wizard reveal" style="--d:.1s">
-          <div class="wiz-inputs">
-            <div class="field">
-              <div class="field-label"><label for="wizKar">Tahmini yıllık net kâr</label><output class="num" id="wizKarOut" style="color:var(--brass-300)">1.200.000 ₺</output></div>
-              <input type="range" id="wizKar" min="250000" max="6000000" step="50000" value="1200000" />
-            </div>
-            <div class="field">
-              <span class="field-label">Ortaklık &amp; hedef</span>
-              <div class="chips dark" id="wizOrtak">
-                <button class="chip active" data-v="tek">Tek kişi, düşük maliyet</button>
-                <button class="chip" data-v="ortak">Çok ortaklı / kurumsal</button>
-                <button class="chip" data-v="yatirim">Yatırım alma / hisse devri</button>
-              </div>
-            </div>
-            <div class="rec swap-in" id="wizRec">
-              <span class="eyebrow">Önerilen yapı</span>
-              <h3 id="wizTitle">—</h3>
-              <p id="wizDesc">—</p>
-              <div class="rec-compare">
-                <div id="wizSahisBox"><span>Şahıs · Gelir vergisi</span><b class="num" id="wizSahis">—</b></div>
-                <div id="wizKurumBox"><span>Ltd./A.Ş. · Kurumlar %25</span><b class="num" id="wizKurum">—</b></div>
-              </div>
-              <a href="#iletisim" class="link-arrow prefill" data-prefill="Şirket Kuruluşu Danışmanlığı" style="color:var(--brass-300)">Kişisel yol haritası isteyin <i data-lucide="arrow-right"></i></a>
-            </div>
-          </div>
-          <div class="card-dark chart-card" style="background:hsl(222 45% 12%)">
-            <svg class="chart" id="wizChart" viewBox="0 0 560 380" role="img" aria-label="Şahıs gelir vergisi ve kurumlar vergisi karşılaştırma grafiği"></svg>
-            <div class="chart-legend">
-              <span><i style="background:var(--rust-400)"></i>Şahıs şirketi gelir vergisi</span>
-              <span><i style="background:var(--sea-400)"></i>Kurumlar vergisi (%25)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= 2026 HADLER ================= -->
-    <section class="section grain" id="hadler">
-      <div class="container">
-        <div class="section-head split reveal">
-          <div style="display:grid;gap:16px">
-            <span class="eyebrow">Mükellef bilgi panosu</span>
-            <h2>2026 pratik bilgiler <em>&amp; hadler</em></h2>
-          </div>
-          <label class="search">
-            <i data-lucide="search"></i>
-            <span class="sr-only">Had veya oran ara</span>
-            <input class="input" id="factSearch" type="search" placeholder="Ara: yemek, kıdem, fatura…" />
-          </label>
-        </div>
-        <div class="facts" id="facts"></div>
-
-        <div class="brackets reveal">
-          <div class="card inputs light-range">
-            <div style="display:grid;gap:8px">
-              <h3>Gelir vergisi dilim simülatörü</h3>
-              <p class="field-hint">GVK md. 103 — 2026 tarifesi. Gelirinizi kaydırın, her dilimin ne kadar doldurduğunu görün.</p>
-            </div>
-            <div class="seg" id="tarifeSeg" style="justify-self:start">
-              <span class="seg-pill"></span>
-              <button class="active" data-v="ucret">Ücret gelirleri</button>
-              <button data-v="disi">Ücret dışı</button>
-            </div>
-            <div class="field">
-              <div class="field-label"><label for="gvGelir">Yıllık vergi matrahı</label><output class="num" id="gvGelirOut">—</output></div>
-              <input type="range" id="gvGelir" min="0" max="7000000" step="10000" value="900000" />
-            </div>
-            <div class="eff">
-              <div class="mini"><small>Toplam vergi</small><b class="num" id="gvToplam" style="font-size:1.3rem">—</b></div>
-              <div class="mini"><small>Efektif oran</small><b class="num" id="gvEfektif" style="font-size:1.3rem">—</b></div>
-              <div class="mini"><small>Marjinal oran</small><b class="num" id="gvMarjinal" style="font-size:1.3rem">—</b></div>
-            </div>
-          </div>
-          <div class="card">
-            <div class="stairs" id="stairs"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= TAKVİM & MEVZUAT ================= -->
-    <section class="section calc-section grain" id="takvim">
-      <div class="container">
-        <div class="section-head split reveal">
-          <div style="display:grid;gap:16px">
-            <span class="eyebrow">GİB takvimi &amp; sirküler</span>
-            <h2>Aralık 2026 <em>vergi takvimi</em></h2>
-          </div>
-          <div class="seg" id="calSeg">
-            <span class="seg-pill"></span>
-            <button class="active" data-v="all">Tümü</button>
-            <button data-v="beyan">KDV &amp; Muhtasar</button>
-            <button data-v="diger">ÖTV &amp; Noter</button>
-          </div>
-        </div>
-
-        <div class="cal-layout reveal">
-          <div class="card">
-            <div style="display:flex;justify-content:space-between;align-items:center">
-              <h3>Aralık 2026</h3>
-              <span class="field-hint" style="display:inline-flex;gap:14px">
-                <span style="display:inline-flex;align-items:center;gap:6px"><i class="dot" style="background:var(--rust-400)"></i>Beyan</span>
-                <span style="display:inline-flex;align-items:center;gap:6px"><i class="dot" style="background:var(--brass-500)"></i>Diğer</span>
-              </span>
-            </div>
-            <div class="month" id="month"></div>
-          </div>
-          <div class="cal-detail" id="events"></div>
-        </div>
-
-        <div style="margin-top:80px" class="reveal">
-          <div class="section-head">
-            <span class="eyebrow">Sirküler &amp; duyurular</span>
-            <h2 style="font-size:clamp(1.6rem,2.6vw,2.2rem)">Güncel mevzuattaki gelişmeler</h2>
-          </div>
-          <div class="accordion" id="accordion"></div>
-        </div>
-
-        <div class="quick-links reveal" aria-label="Resmî kurumlara hızlı erişim">
-          <a href="https://ivd.gib.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="landmark"></i>İnteraktif VD</a>
-          <a href="https://ebeyanname.gib.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="file-check-2"></i>e-Beyanname</a>
-          <a href="https://www.edefter.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="book-open"></i>e-Defter</a>
-          <a href="https://www.sgk.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="users"></i>SGK</a>
-          <a href="https://www.resmigazete.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="newspaper"></i>Resmî Gazete</a>
-          <a href="https://www.turmob.org.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="award"></i>TÜRMOB</a>
-          <a href="https://www.ticaretsicil.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="building-2"></i>Ticaret Sicil</a>
-          <a href="https://www.tcmb.gov.tr/" target="_blank" rel="noopener noreferrer"><i data-lucide="trending-up"></i>TCMB Kurlar</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= İLETİŞİM ================= -->
-    <section class="section on-dark grain" id="iletisim">
-      <div class="container contact">
-        <div class="contact-info reveal">
-          <div class="section-head" style="margin:0">
-            <span class="eyebrow">İletişim &amp; ofis</span>
-            <h2>Bir çay eşliğinde <em>konuşalım.</em></h2>
-            <p class="lead">Yeni şirket kuruluşu, muhasebe devri veya mali danışmanlık için arayın, WhatsApp'tan yazın ya da formu doldurun.</p>
-          </div>
-          <div class="info-list">
-            <div class="info-item">
-              <span class="info-icon"><i data-lucide="map-pin"></i></span>
-              <div><small>Ofis adresi</small><strong>Süleyman Bey Mah. Mimar Sinan Cad. No: 8/9, Merkez / Yalova</strong></div>
-              <button class="icon-btn" id="copyAddr" aria-label="Adresi kopyala"><i data-lucide="copy"></i></button>
-            </div>
-            <a class="info-item" href="tel:+905305279553">
-              <span class="info-icon"><i data-lucide="phone"></i></span>
-              <div><small>Telefon &amp; WhatsApp</small><strong>0530 527 95 53</strong></div>
-              <span class="icon-btn" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
-            </a>
-            <a class="info-item" href="mailto:mmsalihvarol@gmail.com">
-              <span class="info-icon"><i data-lucide="mail"></i></span>
-              <div><small>E-posta</small><strong>mmsalihvarol@gmail.com</strong></div>
-              <span class="icon-btn" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
-            </a>
-          </div>
-          <div class="map">
-            <iframe title="Ofis konumu — Yalova Merkez" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=S%C3%BCleyman%20Bey%20Mah.%20Mimar%20Sinan%20Cad.%20No%3A8%20Yalova&z=16&output=embed"></iframe>
-          </div>
-        </div>
-
-        <form class="form reveal" id="contactForm" style="--d:.1s" novalidate>
-          <h3>Hızlı ön görüşme formu</h3>
-          <p>Bilgilerinizi girin; mesajınız WhatsApp veya e-posta için hazırlansın.</p>
-          <div class="form-row">
-            <div class="float"><input class="input" id="fAd" required placeholder=" " autocomplete="name" /><label for="fAd">Adınız soyadınız *</label></div>
-            <div class="float"><input class="input" id="fTel" type="tel" required placeholder=" " autocomplete="tel" /><label for="fTel">Telefon *</label></div>
-          </div>
+        <div class="cta-banner reveal" style="margin-top:72px">
           <div>
-            <div class="form-group-label">İşletme durumu</div>
-            <div class="chips" id="fTur">
-              <button type="button" class="chip active">Yeni şirket kuracağım</button>
-              <button type="button" class="chip">Şahıs işletmesi</button>
-              <button type="button" class="chip">Limited / Anonim</button>
-              <button type="button" class="chip">Serbest meslek</button>
-            </div>
+            <h2>Yeni şirket mi kuruyorsunuz, muhasebenizi mi taşıyorsunuz?</h2>
+            <p>Yalova Merkez ofisimizde veya online olarak 20 dakikalık ücretsiz ön değerlendirme yapalım.</p>
           </div>
-          <div>
-            <div class="form-group-label">Talep konusu</div>
-            <div class="chips" id="fKonu">
-              <button type="button" class="chip active">Aylık Muhasebe &amp; Mali Müşavirlik</button>
-              <button type="button" class="chip">Şirket Kuruluşu Danışmanlığı</button>
-              <button type="button" class="chip">SGK Teşvik &amp; Bordro</button>
-              <button type="button" class="chip">Vergi Planlaması</button>
-              <button type="button" class="chip">Diğer</button>
-            </div>
+          <div class="cta-banner-actions">
+            <a href="/iletisim/" class="btn btn-brass"><i data-lucide="calendar-check"></i>Ön Görüşme Planla</a>
+            <a href="tel:+905305279553" class="btn btn-ghost"><i data-lucide="phone"></i>0530 527 95 53</a>
           </div>
-          <div class="float"><textarea class="input" id="fMesaj" rows="4" required placeholder=" "></textarea><label for="fMesaj">Kısa notunuz *</label></div>
-          <button type="submit" class="btn" style="justify-self:start"><i data-lucide="send"></i>Talebi hazırla</button>
-          <div class="form-success" id="formSuccess">
-            <strong><i data-lucide="check-circle-2"></i>Talebiniz hazır! Bir kanal seçin:</strong>
-            <div class="btns">
-              <a id="waLink" class="btn btn-wa btn-sm" target="_blank" rel="noopener noreferrer" href="https://wa.me/905305279553"><i data-lucide="message-circle"></i>WhatsApp'tan gönder</a>
-              <a id="mailLink" class="btn btn-sm" href="mailto:mmsalihvarol@gmail.com"><i data-lucide="mail"></i>E-posta ile gönder</a>
-            </div>
-          </div>
-        </form>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <span>© 2026 <strong>SMMM Barış Salih Varol</strong> · salihvarol.com</span>
-      <span>Hesaplama araçları bilgilendirme amaçlıdır; kesin uygulamalar için ofisimizle iletişime geçiniz.</span>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="brand">
+            <span class="brand-mark">SV</span>
+            <span class="brand-text"><strong>SMMM Barış Salih Varol</strong><span>Serbest Muhasebeci Mali Müşavir</span></span>
+          </a>
+          <p>Yalova Merkez ofisimizden şahıs işletmeleri ve sermaye şirketleri için şeffaf, hızlı ve dijital mali müşavirlik hizmetleri.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="/hizmetler/">Mali Müşavirlik Hizmetleri</a></li>
+            <li><a href="/hesaplayicilar/">2026 Mali Hesaplayıcılar</a></li>
+            <li><a href="/sirket-rehberi/">Şirket Türü Rehberi</a></li>
+            <li><a href="/2026-hadler/">2026 Pratik Bilgiler &amp; Hadler</a></li>
+            <li><a href="/vergi-takvimi/">Vergi Takvimi &amp; Mevzuat</a></li>
+            <li><a href="/iletisim/">İletişim &amp; Randevu</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+905305279553">0530 527 95 53</a></li>
+            <li><a href="mailto:mmsalihvarol@gmail.com">mmsalihvarol@gmail.com</a></li>
+            <li><span>Süleyman Bey Mah. Mimar Sinan Cad. No: 8/9, Merkez / Yalova</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <strong>SMMM Barış Salih Varol</strong> · salihvarol.com</span>
+        <span>Hesaplama araçları bilgilendirme amaçlıdır.</span>
+        <span class="footer-credit">Tasarım: <a href="https://dronopter.com.tr" target="_blank" rel="noopener noreferrer">dronopter</a></span>
+      </div>
     </div>
   </footer>
 
